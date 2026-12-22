@@ -37,3 +37,7 @@ hl.window_rule({
 ```
 
 Other Wayland compositors aren't supported. I don't use X11 anymore, so that side isn't tested lately.
+
+## License
+
+GPL-2.0-or-later.
